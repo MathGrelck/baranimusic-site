@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacy Policy — Barani</title>
+  <meta name="description" content="Privacy Policy for Barani, the jukebox app for playlists and internet radio.">
+  <link rel="icon" type="image/png" href="/assets/favicon.png">
+  <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+  <link rel="stylesheet" href="/assets/style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a class="brand-link" href="/">
+        <picture>
+          <source srcset="/assets/icon-dark.png" media="(prefers-color-scheme: dark)">
+          <img class="brand-mini-icon" src="/assets/icon-light.png" alt="" width="30" height="30">
+        </picture>
+        <span>Barani</span>
+      </a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="/support">Support</a>
+        <a href="/privacy" aria-current="page">Privacy</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container doc-page">
+    <div class="doc-header">
+      <h1>Privacy Policy</h1>
+      <p class="doc-meta">Effective date: December 29, 2026 &middot; Applies to the Barani iOS &amp; iPadOS app</p>
+    </div>
+
+    <div class="summary-callout">
+      <strong>Short version:</strong> Barani does not collect, track, sell, or share your personal data. There are no user accounts, no ads, no third-party analytics SDKs, and no Barani backend servers.
+    </div>
+
+    <article class="doc-card">
+      <h2>1. Data We Collect</h2>
+      <p>
+        We do not collect any personal information from you when you use Barani. Your curated playlists, radio stations, visual themes, and settings are stored strictly locally on your device.
+      </p>
+
+      <h2>2. On-Device Security &amp; Face ID / Touch ID</h2>
+      <p>
+        If you enable Settings Lock, Barani uses Apple's built-in <code>LocalAuthentication</code> framework for Face ID or Touch ID. Biometric data never leaves Apple's Secure Enclave and is never accessible to Barani. If you configure a PIN, Barani stores only a salted SHA-256 hash locally in your device's Apple Keychain.
+      </p>
+
+      <h2>3. Apple Music (MusicKit)</h2>
+      <p>
+        If you grant Apple Music permission, Barani uses Apple's official MusicKit framework on-device to read your chosen playlists and control playback using your own Apple Music library and subscription. Your listening data and Apple Music account details are never sent to Barani. Apple's handling of Apple Music data is governed by <a href="https://www.apple.com/legal/privacy/" rel="noopener">Apple's Privacy Policy</a>.
+      </p>
+
+      <h2>4. Apple Photos (Optional Screensavers)</h2>
+      <p>
+        Photo library access is entirely optional and is only requested if you choose a Photo Slideshow or Video Loop screensaver. Selected photos and videos are displayed directly on your device and are never uploaded or shared off-device.
+      </p>
+
+      <h2>5. Internet Radio &amp; External Network Requests</h2>
+      <p>
+        When you search for internet radio stations, Barani queries the public, community-maintained <a href="https://www.radio-browser.info/" rel="noopener">Radio Browser</a> directory API to retrieve station names, stream URLs, and station logos. When you play a radio station, your device connects directly to that broadcaster's public stream URL. As with any standard internet connection, those servers receive your IP address and standard HTTP request headers. Barani also derives your country code locally from your device time zone and locale to surface local radio stations, without requesting GPS or CoreLocation access.
+      </p>
+
+      <h2>6. In-App Purchases</h2>
+      <p>
+        Optional in-app purchases and supporter unlocks are handled exclusively by Apple via StoreKit and the App Store. Barani never sees or stores your payment details, billing address, or Apple Account information.
+      </p>
+
+      <h2>7. Children's Privacy</h2>
+      <p>
+        Because Barani collects no personal data from any user, we do not knowingly collect personal information from children.
+      </p>
+
+      <h2>8. Changes to This Policy</h2>
+      <p>
+        If Barani's privacy practices ever change in a future update, we will update this page and revise the effective date above before releasing the change.
+      </p>
+
+      <h2>9. Contact</h2>
+      <p>
+        Barani is developed by an independent developer based in Denmark. If you have any questions about this Privacy Policy, please email <a href="mailto:support@baranimusic.app">support@baranimusic.app</a>.
+      </p>
+    </article>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <span>&copy; 2026 Barani</span>
+      <div class="footer-links">
+        <a href="/">Home</a>
+        <a href="https://apps.apple.com/app/id6853700607" rel="noopener">App Store</a>
+        <a href="/support">Support</a>
+        <a href="mailto:support@baranimusic.app">support@baranimusic.app</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
