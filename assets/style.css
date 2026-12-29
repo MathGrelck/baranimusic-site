@@ -68,9 +68,9 @@ a:hover {
 
 .container {
   width: 100%;
-  max-width: 860px;
+  max-width: 980px;
   margin: 0 auto;
-  padding: 0 24px;
+  padding: 0 clamp(16px, 4vw, 32px);
 }
 
 .topbar {
@@ -126,6 +126,7 @@ a:hover {
 
 main {
   flex: 1;
+  min-width: 0;
 }
 
 .hero {
@@ -381,14 +382,16 @@ main {
 }
 
 .showcase {
+  width: 100%;
   padding: 6px 0 44px;
 }
 
 .device-frame {
-  max-width: 780px;
+  width: 100%;
+  max-width: 100%;
   margin: 0 auto;
-  padding: 12px;
-  border-radius: 28px;
+  padding: clamp(8px, 1.4vw, 14px);
+  border-radius: clamp(18px, 2.8vw, 28px);
   background: linear-gradient(145deg, #252529 0%, #111114 100%);
   box-shadow:
     0 28px 64px rgba(0, 0, 0, 0.24),
@@ -410,15 +413,18 @@ main {
 .device-screen {
   position: relative;
   width: 100%;
-  aspect-ratio: 1440 / 940;
-  border-radius: 17px;
+  aspect-ratio: 1072 / 704;
+  border-radius: clamp(11px, 1.8vw, 18px);
   overflow: hidden;
   background: #0b0d14;
 }
 
 .device-screen video {
+  position: absolute;
+  inset: 0;
   width: 100%;
   height: 100%;
+  max-width: 100%;
   display: block;
   object-fit: cover;
 }
@@ -428,15 +434,4 @@ main {
   text-align: center;
   color: var(--text-muted);
   font-size: 0.9rem;
-}
-
-@media (max-width: 640px) {
-  .device-frame {
-    padding: 8px;
-    border-radius: 20px;
-  }
-
-  .device-screen {
-    border-radius: 13px;
-  }
 }
