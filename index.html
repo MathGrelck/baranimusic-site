@@ -14,7 +14,7 @@
   <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png?v=2">
   <link rel="icon" type="image/png" sizes="64x64" href="/assets/favicon.png?v=2">
   <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png?v=2">
-  <link rel="stylesheet" href="/assets/style.css?v=2">
+  <link rel="stylesheet" href="/assets/style.css?v=3">
 </head>
 <body>
   <header class="topbar">
@@ -51,46 +51,108 @@
       </div>
     </section>
 
-    <section class="showcase" aria-label="App preview">
-      <div class="device-frame">
-        <div class="device-screen">
-          <video
-            autoplay
-            loop
-            muted
-            playsinline
-            preload="auto"
-            width="1072"
-            height="704"
-            poster="/assets/demo-poster.jpg?v=3"
-            aria-label="Barani running on iPad mini: scrolling live radio channels and curated playlists"
-          >
-            <source src="/assets/demo-hevc.mp4?v=3" type='video/mp4; codecs="hvc1"'>
-            <source src="/assets/demo.mp4?v=3" type="video/mp4">
-          </video>
+    <div class="feature-showcases">
+      <section class="feature-showcase" aria-labelledby="feature-carousel">
+        <div class="feature-header">
+          <h2 id="feature-carousel">Tactile Cover Carousel</h2>
+          <p>Swipe through bold, full-bleed cover art and tap to play. Flip any playlist cover to browse and jump straight to a track.</p>
         </div>
-      </div>
-      <p class="showcase-caption">Browse live radio stations and curated playlists with a single swipe.</p>
-    </section>
+        <div class="device-frame">
+          <div class="device-screen">
+            <video
+              class="showcase-video"
+              autoplay
+              loop
+              muted
+              playsinline
+              preload="auto"
+              width="1072"
+              height="704"
+              poster="/assets/demo-poster.jpg?v=3"
+              aria-label="Barani running on iPad mini: scrolling live radio channels and curated playlists in the cover carousel"
+            >
+              <source src="/assets/demo-hevc.mp4?v=3" type='video/mp4; codecs="hvc1"'>
+              <source src="/assets/demo.mp4?v=3" type="video/mp4">
+            </video>
+          </div>
+        </div>
+      </section>
 
-    <section class="features" aria-label="Highlights">
-      <article class="card">
-        <h2>Tactile Cover Carousel</h2>
-        <p>Swipe through bold, full-bleed cover art and tap to play. Flip any playlist cover to browse and jump straight to a track.</p>
-      </article>
-      <article class="card">
-        <h2>Apple Music &amp; Live Radio</h2>
-        <p>Mix your curated Apple Music playlists with live internet radio stations from around the world — or add your own stream URLs.</p>
-      </article>
-      <article class="card">
-        <h2>Kid- &amp; Guest-Ready Lock</h2>
-        <p>Lock Settings behind Face ID, Touch ID, or a PIN so kids and guests can browse and play freely without changing your curation.</p>
-      </article>
-      <article class="card">
-        <h2>Ambient Screensavers &amp; Themes</h2>
-        <p>Keep your mounted screen inviting with adaptive artwork backdrops, photo slideshows, video loops, and playful ambient screensavers.</p>
-      </article>
-    </section>
+      <section class="feature-showcase" aria-labelledby="feature-radio">
+        <div class="feature-header">
+          <h2 id="feature-radio">Apple Music &amp; Live Radio</h2>
+          <p>Mix your curated Apple Music playlists with live internet radio stations from around the world — or add your own stream URLs.</p>
+        </div>
+        <div class="device-frame">
+          <div class="device-screen">
+            <video
+              class="showcase-video"
+              loop
+              muted
+              playsinline
+              preload="metadata"
+              width="1072"
+              height="704"
+              poster="/assets/demo-radio-poster.jpg?v=1"
+              aria-label="Barani Settings on iPad mini: curating Apple Music playlists, searching live radio stations, and adding custom stream URLs"
+            >
+              <source src="/assets/demo-radio-hevc.mp4?v=1" type='video/mp4; codecs="hvc1"'>
+              <source src="/assets/demo-radio.mp4?v=1" type="video/mp4">
+            </video>
+          </div>
+        </div>
+      </section>
+
+      <section class="feature-showcase" aria-labelledby="feature-lock">
+        <div class="feature-header">
+          <h2 id="feature-lock">Kid- &amp; Guest-Ready Lock</h2>
+          <p>Lock Settings behind Face ID, Touch ID, or a PIN so kids and guests can browse and play freely without changing your curation.</p>
+        </div>
+        <div class="device-frame">
+          <div class="device-screen">
+            <video
+              class="showcase-video"
+              loop
+              muted
+              playsinline
+              preload="metadata"
+              width="1072"
+              height="704"
+              poster="/assets/demo-kiosk-poster.jpg?v=1"
+              aria-label="Barani on iPad mini: unlocking protected Settings with a PIN passcode and configuring Access Restriction"
+            >
+              <source src="/assets/demo-kiosk-hevc.mp4?v=1" type='video/mp4; codecs="hvc1"'>
+              <source src="/assets/demo-kiosk.mp4?v=1" type="video/mp4">
+            </video>
+          </div>
+        </div>
+      </section>
+
+      <section class="feature-showcase" aria-labelledby="feature-screensavers">
+        <div class="feature-header">
+          <h2 id="feature-screensavers">Ambient Screensavers &amp; Themes</h2>
+          <p>Keep your mounted screen inviting with adaptive Dark and Light backdrops, photo slideshows, video loops, and playful ambient screensavers.</p>
+        </div>
+        <div class="device-frame">
+          <div class="device-screen">
+            <video
+              class="showcase-video"
+              loop
+              muted
+              playsinline
+              preload="metadata"
+              width="1072"
+              height="704"
+              poster="/assets/demo-screensavers-poster.jpg?v=1"
+              aria-label="Barani on iPad mini: switching adaptive Dark and Light themes and showcasing Molten Glow, Helium Balloons, New Year's Fireworks, and Christmas Woods screensavers"
+            >
+              <source src="/assets/demo-screensavers-hevc.mp4?v=1" type='video/mp4; codecs="hvc1"'>
+              <source src="/assets/demo-screensavers.mp4?v=1" type="video/mp4">
+            </video>
+          </div>
+        </div>
+      </section>
+    </div>
   </main>
 
   <footer class="footer">
@@ -104,5 +166,36 @@
       </div>
     </div>
   </footer>
+
+  <script>
+    (function () {
+      var videos = document.querySelectorAll('.showcase-video');
+      if (!videos.length) return;
+      var prefersReduced = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      if (prefersReduced) {
+        videos.forEach(function (v) { v.pause(); });
+        return;
+      }
+      if (!('IntersectionObserver' in window)) {
+        videos.forEach(function (v) {
+          var p = v.play();
+          if (p && typeof p.catch === 'function') p.catch(function () {});
+        });
+        return;
+      }
+      var observer = new IntersectionObserver(function (entries) {
+        entries.forEach(function (entry) {
+          var video = entry.target;
+          if (entry.isIntersecting) {
+            var p = video.play();
+            if (p && typeof p.catch === 'function') p.catch(function () {});
+          } else {
+            video.pause();
+          }
+        });
+      }, { threshold: 0.15 });
+      videos.forEach(function (v) { observer.observe(v); });
+    })();
+  </script>
 </body>
 </html>
