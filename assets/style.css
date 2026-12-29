@@ -379,3 +379,64 @@ main {
     padding: 22px;
   }
 }
+
+.showcase {
+  padding: 6px 0 44px;
+}
+
+.device-frame {
+  max-width: 780px;
+  margin: 0 auto;
+  padding: 12px;
+  border-radius: 28px;
+  background: linear-gradient(145deg, #252529 0%, #111114 100%);
+  box-shadow:
+    0 28px 64px rgba(0, 0, 0, 0.24),
+    0 8px 20px rgba(0, 0, 0, 0.14),
+    inset 0 1px 0 rgba(255, 255, 255, 0.16),
+    inset 0 0 0 1px rgba(255, 255, 255, 0.06);
+}
+
+@media (prefers-color-scheme: dark) {
+  .device-frame {
+    box-shadow:
+      0 32px 72px rgba(0, 0, 0, 0.65),
+      0 10px 24px rgba(0, 0, 0, 0.45),
+      inset 0 1px 0 rgba(255, 255, 255, 0.2),
+      inset 0 0 0 1px rgba(255, 255, 255, 0.08);
+  }
+}
+
+.device-screen {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 1440 / 940;
+  border-radius: 17px;
+  overflow: hidden;
+  background: #0b0d14;
+}
+
+.device-screen video {
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: cover;
+}
+
+.showcase-caption {
+  margin: 14px 0 0;
+  text-align: center;
+  color: var(--text-muted);
+  font-size: 0.9rem;
+}
+
+@media (max-width: 640px) {
+  .device-frame {
+    padding: 8px;
+    border-radius: 20px;
+  }
+
+  .device-screen {
+    border-radius: 13px;
+  }
+}
